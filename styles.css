@@ -147,3 +147,32 @@ cite{
     color: #1F2937;
     font-weight: 700;
 }
+
+.cta{
+    padding: 60px 80px;
+}
+
+.cta-box{
+    padding: 50px 80px;
+    color: #F9FAF8;
+    display: flex;
+    justify-content: space-between;
+    background-color: #3882F6;
+    border-radius: 12px;
+}
+
+.cta-text p{
+    font-size: 16px;
+    color: #E5E7EB;
+}
+
+.btn-outline{
+    padding: 0px 20px;
+    background-color: transparent;
+    color: #F9FAF8;
+    font-weight: 700;
+    font-size: 15px;
+    border: 2px solid #F9FAF8;
+    border-radius: 12px;
+    cursor: pointer;
+}
