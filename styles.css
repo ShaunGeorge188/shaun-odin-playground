@@ -176,3 +176,11 @@ cite{
     border-radius: 12px;
     cursor: pointer;
 }
+
+footer {
+    background-color: #1F2937;
+    text-align: center;
+    padding: 24px;
+    color: #E5E7EB;
+    font-size: 16px;
+}
